@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CRUD de productos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Productos</h1>
+
+  <div id="mensaje" hidden></div>
+
+  <form id="formulario" novalidate>
+    <h2 id="titulo-formulario">Nuevo producto</h2>
+    <input type="hidden" id="id">
+
+    <label>Nombre
+      <input type="text" id="nombre" maxlength="100" required>
+    </label>
+    <label>Precio
+      <input type="number" id="precio" min="0" step="0.01" required>
+    </label>
+    <label>Existencias
+      <input type="number" id="existencias" min="0" step="1" required>
+    </label>
+    <label>Categoría
+      <select id="categoria" required></select>
+    </label>
+
+    <div class="botones">
+      <button type="submit" id="btn-guardar">Guardar</button>
+      <button type="button" id="btn-cancelar" hidden>Cancelar</button>
+    </div>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Precio</th>
+        <th>Existencias</th>
+        <th>Categoría</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody id="lista"></tbody>
+  </table>
+
+  <script src="app.js"></script>
+</body>
+</html>

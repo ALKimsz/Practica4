@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 15px;
+  color: #222;
+}
+
+h1 { color: #1f4e8c; }
+h2 { margin-top: 0; font-size: 18px; }
+
+#formulario {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+#formulario h2, .botones { grid-column: 1 / -1; }
+
+label { display: flex; flex-direction: column; font-weight: bold; font-size: 14px; gap: 4px; }
+input, select { padding: 7px; font-size: 15px; border: 1px solid #aaa; border-radius: 4px; }
+.error-campo { color: #b00020; font-weight: normal; font-size: 13px; }
+
+button {
+  padding: 7px 14px;
+  font-size: 14px;
+  border: 1px solid #1f4e8c;
+  background: #1f4e8c;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button.secundario { background: white; color: #1f4e8c; }
+button.eliminar { background: white; color: #b00020; border-color: #b00020; }
+.botones { display: flex; gap: 8px; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { border-bottom: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background: #eef2f8; }
+td.num { text-align: right; }
+
+#mensaje { padding: 10px 14px; border-radius: 4px; margin-bottom: 16px; }
+#mensaje.ok { background: #e6f4ea; color: #1e6b34; }
+#mensaje.error { background: #fdecea; color: #8f1d12; }
+[hidden] { display: none !important; }
+
+@media (max-width: 600px) { #formulario { grid-template-columns: 1fr; } }
